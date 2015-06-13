@@ -1,6 +1,7 @@
 # Composer #
 Composer is a package manager for PHP applications. It is the simplest way of downloading and installing the AntLog application plus all the other packages it depends upon.
 
+## Install Composer ##
 You can download and install Composer from [getcomposer.org](https://getcomposer.org/download/).  
 For Windows, you can simply download and run [ComposerSetup.exe](https://getcomposer.org/Composer-Setup.exe). The Windows installer is recommended as it updates the Windows path so that composer can be run by calling `composer` from any directory.
 
@@ -10,6 +11,7 @@ Once Composer has been installed, open a command line (`cmd.exe`) and change to 
 
     composer global require "fxp/composer-asset-plugin:1.0.0"
 
+## Install AntLog ##
 This command will download and install AntLog:
 
     composer create-project --repository-url http://antlog.garya.org.uk --no-dev garya/antlog antlog
