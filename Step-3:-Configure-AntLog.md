@@ -1,4 +1,3 @@
-# Configure AntLog #
 There are some steps needed to configure AntLog and the database that it uses before it is ready for use.
 
 ## Configure Database Connection ##
