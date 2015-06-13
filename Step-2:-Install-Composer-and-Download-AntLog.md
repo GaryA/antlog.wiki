@@ -14,6 +14,6 @@ Once Composer has been installed, open a command line (`cmd.exe`) and change to 
 ## Install AntLog ##
 This command will download and install AntLog:
 
-    composer create-project --repository-url http://antlog.garya.org.uk --no-dev garya/antlog antlog
+    composer create-project --repository-url http://antlog.garya.org.uk --no-dev --stability=beta garya/antlog antlog
 
 This process takes some time but should complete with no errors. You should end up with a new set of folders and files under `C:\xampp\htdocs\antlog`.
