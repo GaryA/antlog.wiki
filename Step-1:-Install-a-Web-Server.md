@@ -4,11 +4,11 @@ AntLog requires a web server to run. The most common web server is Apache, but A
 Note that AntLog requires a web server even if it is to be used on a single machine.
 
 ## XAMPP ##
-The simplest way to install the Apache webserver (plus mySQL and PHP) is to install [XAMPP](https://www.apachefriends.org/download.html). If you don't want to go to the bother of installing XAMPP as such, you can install it as a [Portable App](http://portableapps.com/apps/development/xampp). The portable App is not the latest version of XAMPP but it is recent enough for the needs of AntLog.
+The simplest way to install the Apache webserver (plus mySQL and PHP) is to install [XAMPP](https://www.apachefriends.org/download.html). For running AntLog on Windows, it's easiest to install XAMPP as a  [Portable App](http://portableapps.com/apps/development/xampp). In fact both download routes take you to the SourceForge page where you can choose either version. Select the latest version from the list, then select the xampp-portable executable (currently `xampp-portable-win32-5.6.8-0-VC11-installer.exe`). Download and run the Windows installer and accept the default option to install to `c:\xampp`. 
 
-XAMPP is available for Windows, OSX and Linux. Most Linux distributions provide Apache, mySQL and PHP packages so you may wish to use those versions instead.
+XAMPP is also available for OSX and Linux. Most Linux distributions provide Apache, mySQL and PHP packages so you may wish to use those versions instead.
 
-Once XAMPP is installed, you have to start the server. In Windows, run `xampp_start.exe` in the XAMPP installation folder. To check that the server is running, open a web browser and enter `http://localhost` into the address bar. You should see the XAMPP welcome page to confirm that everything is working correctly.
+Once XAMPP is installed, you have to start the server. If using the Windows portable app, run `C:\xampp\xampp_start.exe`. To check that the server is running, open a web browser and enter `http://localhost` into the address bar. You should see the XAMPP welcome page to confirm that everything is working correctly.
 
 ## mySQL ##
 mySQL is the database used to store all of AntLog's data. mySQL is automatically installed as part of XAMPP, so there should be nothing to do.
