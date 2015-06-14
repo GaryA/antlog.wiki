@@ -7,7 +7,7 @@ For Windows, you can simply download and run [ComposerSetup.exe](https://getcomp
 
 Please refer to the [Composer documentation](https://getcomposer.org/doc/) if you run into any problems or wish to know more about Composer.
 
-Once Composer has been installed, open a command line (`cmd.exe`) and change to the `C:\xampp\htdocs` folder. Enter the following command to allow Composer to manage some of the framework dependencies:
+Once Composer has been installed, open a command line (`cmd.exe`) and change to the `C:\xampp` folder. Enter the following command to allow Composer to manage some of the framework dependencies:
 
     composer global require "fxp/composer-asset-plugin:1.0.0"
 
@@ -16,4 +16,4 @@ This command will download and install AntLog:
 
     composer create-project --repository-url http://antlog.garya.org.uk --no-dev --stability=beta garya/antlog antlog
 
-This process takes some time but should complete with no errors. You should end up with a new set of folders and files under `C:\xampp\htdocs\antlog`.
+This process takes some time but should complete with no errors. You should end up with a new set of folders and files under `C:\xampp\antlog`. Move the folder `C:\xampp\antlog\antlog` into `C:\xampp\htdocs`. This can be done via the command line or the Windows file explorer.
