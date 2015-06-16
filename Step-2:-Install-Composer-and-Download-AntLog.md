@@ -16,4 +16,27 @@ This command will download and install AntLog:
 
     composer create-project --repository-url http://antlog.garya.org.uk --no-dev --stability=beta garya/antlog antlog
 
-This process takes some time but should complete with no errors. You should end up with a new set of folders and files under `C:\xampp\antlog`. Move the folder `C:\xampp\antlog\antlog` into `C:\xampp\htdocs`. This can be done via the command line or the Windows file explorer.
+This process takes some time but should complete with no errors. You should end up with a new set of folders and files under `C:\xampp\antlog`.  
+Move the folder `C:\xampp\antlog\antlog` into `C:\xampp\htdocs`. This can be done via the command line or the Windows file explorer.
+
+You should end up with a file structure like this (there are other folders and files that are not shown in this list):
+```
+c:\xampp
+  antlog
+    assets
+    commands
+    config
+    controllers
+    mail
+    models
+    runtime
+    tests
+    vendor
+    views
+    widgets
+  htdocs
+    antlog
+    xampp
+  mysql
+  php
+```
