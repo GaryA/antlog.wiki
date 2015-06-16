@@ -6,7 +6,7 @@ The intention is that AntLog is run on a local machine, potentially on a local n
 
 The easiest way to install AntLog is by using Composer to install AntLog and all the libraries it depends upon. The installation of Composer is also described in the installation guide.
 
-[Step 1](https://github.com/GaryA/antlog/wiki/Step-1:-Install-a-Web-Server)
-[Step 2](https://github.com/GaryA/antlog/wiki/Step-2:-Install-Composer-and-Download-AntLog)
-[Step 3](https://github.com/GaryA/antlog/wiki/Step-3:-Configure-AntLog)
-[Getting Started with AntLog](https://github.com/GaryA/antlog/wiki/Getting-Started-with-AntLog)
+[Step 1](https://github.com/GaryA/antlog/wiki/Step-1:-Install-a-Web-Server)  
+[Step 2](https://github.com/GaryA/antlog/wiki/Step-2:-Install-Composer-and-Download-AntLog)  
+[Step 3](https://github.com/GaryA/antlog/wiki/Step-3:-Configure-AntLog)  
+[Getting Started with AntLog](https://github.com/GaryA/antlog/wiki/Getting-Started-with-AntLog)  
