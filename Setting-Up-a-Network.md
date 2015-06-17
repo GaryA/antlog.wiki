@@ -16,7 +16,7 @@ If the event venue doesn't provide wi-fi you can use your own wi-fi router to pr
 Follow the instructions above to find the IP address of the AntLog server.
 
 ## Using a PC as a Wireless Access Point ##
-[How To Geek](http://www.howtogeek.com/112050/how-to-turn-your-windows-8-laptop-into-a-wireless-access-point/) provide step-by-step instructions to set up a Windows 7 or 8 PC as a Wireless Access Point. Alternatively, you could choose to use the open source [VirtualRouter](https://virtualrouter.codeplex.com/) app. Both of these solutions allow you to choose the SSID and password for people to sign into the network with.
+[How To Geek](http://www.howtogeek.com/112050/how-to-turn-your-windows-8-laptop-into-a-wireless-access-point/) provide step-by-step instructions to set up a Windows 7 or 8 PC as a Wireless Access Point. Alternatively, you could choose to use the open source [VirtualRouter](https://virtualrouter.codeplex.com/) app. Both of these solutions allow you to choose the SSID and password for people to sign into the network with. [This article](http://www.techradar.com/news/computing/pc/how-to-turn-your-windows-7-laptop-into-a-wireless-hotspot-657138) gives details of both methods. It also makes it clear that the command prompt must be run as administrator, and explains how to do so.
 
 A PC won't provide such a good network as a proper wi-fi router but it's probably a "good enough" solution and requires less hardware.
 
