@@ -17,6 +17,8 @@ Open the file `antlog\config\web.php` in a text editor such as Notepad. Set the 
 Make sure nothing else in the file is disturbed and that the path is enclosed in single quotes. Save and close the file.
 
 ## Create the Database ##
+First, ensure that your web server is running. Run `C:\xampp\xampp_start.exe` if it's not already running.
+
 Open a web browser and type `http://localhost/phpmyadmin` in the address bar.  
 PhpMyAdmin is XAMPP's database management program. To configure AntLog it's necessary to set up the database by importing an SQL file. This is the only time that phpMyAdmin is required for AntLog.  
 Click on the `Import` tab at the top of the screen.  
@@ -24,4 +26,9 @@ Click on the `Browse...` button, navigate to the directory where AntLog is insta
 Scroll to the bottom of the page and click the `Go` button.  
 After a short while a success message should be displayed.
 
+## Run AntLog ##
 That's it! Point your browser at `http://localhost/antlog` and you should see AntLog running!
+
+Don't forget to stop the web server when you have finished (run `C:\xampp\xampp_stop.exe`).
+
+Don't forget to start the web server before trying to use AntLog - the web server will not start automatically unless you configure it to (not recommended!). You can add a desktop shortcut to `xampp_start` and `xampp_stop` if you want.
