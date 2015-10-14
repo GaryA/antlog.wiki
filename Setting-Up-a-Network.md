@@ -4,9 +4,9 @@ AntLog 3 can be run on a single machine, but it really gives a benefit over AntL
 If the event venue has an accessible wi-fi network it should be very easy to set up AntLog as a server accessible by any other devices connected to the network.
 
 First, connect the AntLog PC to the wi-fi network.  
-Next, open a command prompt (`cmd.exe`) and enter `ipconfig`  
-Look for a line that starts `IPv4 Address` and make a note of the corresponding number (xxx.xxx.xxx.xxx)  
 Start Xampp (`C:\xampp\xampp_start.exe`)
+Open AntLog in a web browser (`http://localhost/antlog`)
+AntLog shows the IP address of its server in the top-left corner of the page in the form xxx.xxx.xxx.xxx
 
 Other users will now be able to access AntLog via the IP address (`http://xxx.xxx.xxx.xxx/antlog`)
 
