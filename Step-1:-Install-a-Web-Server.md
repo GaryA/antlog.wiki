@@ -19,6 +19,7 @@ From the XAMPP welcome page, phpMyAdmin can be accessed from the menu on the lef
 PHP is also installed as part of XAMPP. Open a command-line window and change to the folder where XAMPP is installed, then to the php folder below it. Run `php --version` and if all is well you will see the PHP version and copyright messages. Note that AntLog requires PHP version 5.4 or later.
 
 ### Enable openSSL ###
+OpenSSL is only needed to install AntLog via Composer. It's not needed if you are installing by copying the zip file.
 OpenSSL must be enabled in order for PHP to access `https://` sites - needed to install Composer and AntLog. 
 Open the file `C:\xampp\php\php.ini` in a text editor such as Notepad. Search for the line  
 ```
