@@ -11,3 +11,5 @@ The event organiser can confirm or delete entrants to the event, do the draw and
 Finally the event organiser can import the database downloaded from the online site, and export the database to update the central database.
 
 For security reasons, the database exported from the online version of Antlog is somewhat redacted. All of the user passwords are set to "password" and the email addresses to "email@example.com". The administrator password is set to "admin". Only if passwords or email addresses are changed are they exported from the database.
+
+Follow the `Pages` links in the box on the right to find out more about Antlog.
