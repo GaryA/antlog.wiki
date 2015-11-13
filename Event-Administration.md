@@ -38,10 +38,22 @@ Fights may be run in any order. It usually makes most sense to run the fights in
 ## Correcting results ##
 If an incorrect result is entered it is possible to correct it as long as no dependent fight has been completed. For example, if A fights B and C fights D with the two winners fighting in the next round and the two losers fighting in the next round, then the result of A vs B can be changed as long as neither A nor B have fought in the next round.
 
-To correct a fight, click on the `Show completed` link on the fights page. This will show completed fights in addition to future fights. Instead of a `vs` button there will be a `change` button. When the `change` button is clicked Antlog will check whether the result can be changed. If a change is possible a confirmation dialog is shown. If a change is not possible a message is displayed.
+To correct a fight, click on the `Show completed` link on the fights page. This will show completed fights in addition to future fights. Instead of a `vs` button there will be a `change` button.
+
+![Showing completed fights](images/event-fights-list-change-admin.png)
+
+When the `change` button is clicked Antlog will check whether the result can be changed. If a change is possible a confirmation dialog is shown.
+
+![Changing a result](images/event-change-popup-yes.png)
+
+If a change is not possible a message is displayed.
+
+![Result that cannot be changed](images/event-change-popup-no.png)
 
 ## Completing an Event ##
 When the final is reached Antlog will automatically re-run the final if necessary to complete the double elimination. When the event is complete the results page will be displayed with placings shown for all robots that progressed beyond the group stages (i.e. the last 16 in the case of an 8-group event).
+
+![Results table](images/event-results.png)
 
 ## Saving The Results ##
 The results are automatically saved to the database as they are entered. The database must be exported and sent to antlog <at> garya.org.uk to update the central database.

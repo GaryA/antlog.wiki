@@ -8,14 +8,22 @@ Teams are encouraged to sign up for events in advance using the online version o
 
 During sign-up teams can view the list of entries for the event.
 
+![List of Entrants](images/entrant-list.png)
+
 ## Viewing Fights ##
 When the event is running teams can view all up-coming fights and the results of all fights in real time.
 
 The fights page will show not just the up-coming fights that are completely known, but also those where one robot is known but the other is still to be determined by the result of a preceding fight. This means that every robot still in the competition will be visible in the fights list at all times. Robots do not "disappear" just because they have a bye or are waiting for another fight to determine their next opponent.
 
+![List of Upcoming Fights](images/event-fights-list-unknown.png)
+
 Completed fights can also be viewed to allow teams to track the overall progress of the event.
 
 During an event the entrants page will show all entrants by group and also whether each entrant is in the winners' or losers' bracket, or out of the competition.
 
+![Status of Entrants](images/entrant-list-status.png)
+
 ## Viewing Results ##
 When the event is complete the results table can be viewed, showing the placing of all robots that progress beyond the group stages.
+
+![Event Results](images/event-results.png)

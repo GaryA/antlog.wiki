@@ -29,6 +29,9 @@ After a short while a success message should be displayed.
 ## Run AntLog ##
 That's it! Point your browser at `http://localhost/antlog` and you should see AntLog running!
 
+![AntLog Main Screen](images/front-page.png)
+
 Don't forget to stop the web server when you have finished (run `C:\xampp\xampp_stop.exe`).
 
-Don't forget to start the web server before trying to use AntLog - the web server will not start automatically unless you configure it to (not recommended!). You can add a desktop shortcut to `xampp_start` and `xampp_stop` if you want.
+Don't forget to start the web server before trying to use AntLog - the web server will not start automatically unless you configure it to (not recommended!). 
+You can add a desktop shortcut to `xampp_start` and `xampp_stop` if you want.
