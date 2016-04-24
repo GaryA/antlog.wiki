@@ -12,5 +12,5 @@ The installation of Composer is also described in the installation guide.
 
 [Step 1](https://github.com/GaryA/antlog/wiki/Installation-Step-1)  
 [Step 2](https://github.com/GaryA/antlog/wiki/Installation-Step-2)  
-[Step 3](https://github.com/GaryA/antlog/wiki/Installation-Step-3)  
+[Step 3](https://github.com/GaryA/antlog/wiki/Installation-Step-3-%28Manual-Setup%29)  
 [Installing Composer and the AntLog Development Build](https://github.com/GaryA/antlog/wiki/Installation-Development)
