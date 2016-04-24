@@ -56,6 +56,6 @@ When the final is reached Antlog will automatically re-run the final if necessar
 ![Results table](images/event-results.png)
 
 ## Saving The Results ##
-The results are automatically saved to the database as they are entered. The database must be exported and sent to antlog <at> garya.org.uk to update the central database.
+The results are automatically saved to the database as they are entered. The database must be exported and sent to antlog (at) garya.org.uk to update the central database.
 
 Exporting the database will download a `.sql` file which can then be attached to an email.
