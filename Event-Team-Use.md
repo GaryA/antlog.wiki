@@ -23,6 +23,10 @@ During an event the entrants page will show all entrants by group and also wheth
 
 ![Status of Entrants](images/entrant-list-status.png)
 
+Each team page also shows a list of up-coming fights for all the robots in the team.
+
+![Team View](images/event-team-details.png)
+
 ## Viewing Results ##
 When the event is complete the results table can be viewed, showing the placing of all robots that progress beyond the group stages.
 

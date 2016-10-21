@@ -5,10 +5,12 @@ If the event venue has an accessible wi-fi network it should be very easy to set
 
 First, connect the AntLog PC to the wi-fi network.  
 Start Xampp (`C:\xampp\xampp_start.exe`)
-Open AntLog in a web browser (`http://localhost/antlog`)
+Open AntLog in a web browser (`http://localhost`)
 AntLog shows the IP address of its server in the top-left corner of the page in the form xxx.xxx.xxx.xxx
 
-Other users will now be able to access AntLog via the IP address (`http://xxx.xxx.xxx.xxx/antlog`)
+Other users will now be able to access AntLog via the IP address (`http://xxx.xxx.xxx.xxx`)
+
+Note that this may not work on "public" wi-fi networks due to their security settings. Often these wireless access points are configured so that the devices connected to them _cannot_ "see" each other.
 
 ## Using Your Own Router ##
 If the event venue doesn't provide wi-fi you can use your own wi-fi router to provide a local network.  You don't need a broadband internet connection or even a phone line. You only need to supply power to the router and it will provide a local area network (but no internet access). You will need to set the router up to broadcast its SSID and tell everyone the security password/key so that they can connect to it.

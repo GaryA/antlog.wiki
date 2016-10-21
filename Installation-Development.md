@@ -1,3 +1,16 @@
+# Web Server #
+Antlog requires a webserver to run on. Download and install Xampp and enable openSSL.
+
+### Enable openSSL ###
+OpenSSL is only needed to install AntLog via Composer. It's not needed if you are installing by copying the zip file.
+OpenSSL must be enabled in order for PHP to access `https://` sites - needed to install Composer and AntLog. 
+Open the file `C:\xampp\php\php.ini` in a text editor such as Notepad. Search for the line  
+```
+;extension=php_openssl.dll
+```
+(around line 1000 - use the editor's search function!)  
+Remove the semi-colon that comments out this line.
+
 # Composer #
 Composer is a package manager for PHP applications. It is the simplest way of downloading and installing the AntLog application plus all the other packages it depends upon.
 

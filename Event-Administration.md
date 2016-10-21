@@ -2,7 +2,7 @@
 At an event the event organiser will need to use the `admin` account. Only the administrator can do the event draw and run fights.
 
 ## Robot Signup ##
-Robots can be signed up in advance online or at the event. Users may sign up their own robots but the entry needs to be confirmed by the administrator. Users may also delete their own entries if a robot is not able to start the competition.
+Robots can be signed up in advance online or at the event. Users may sign up their own robots but the entry needs to be confirmed by the administrator. Users may also delete their own entries if a robot is not able to start the competition. The administrator can also sign up robots (from any team) at an event.
 
 ## Robot Technical Checks ##
 ![Entrants list stage 1](images/entrant-list-admin.png)
@@ -58,4 +58,4 @@ When the final is reached Antlog will automatically re-run the final if necessar
 ## Saving The Results ##
 The results are automatically saved to the database as they are entered. The database must be exported and sent to antlog <at> garya.org.uk to update the central database.
 
-Exporting the database will download a `.sql` file which can then be attached to an email.
+Exporting the database will download a `.sql` file which can then be attached to an email. The export page includes an email link.
