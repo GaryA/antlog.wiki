@@ -2,13 +2,13 @@
 Antlog is used on a local server at an event, so that the event is not dependent on an internet connection. 
 There is also an online version that provides a central database, making it possible to sign robots up for events in advance and providing a record of the results of previous events.
 
-[[images/front-page.png]]
+![AntLog Main Screen](images/front-page.png)
 
 ## Antlog Online ##
 The online version allows users to create accounts (teams), manage their account and robots, create and manage events, 
 enter robots into events and download the database to run on a local server at an event. It also allows users to view the results of previous events.
 
-[[images/title-web.png]]
+![Title Bar of Web Installation](images/title-web.png)
 
 ## Antlog Local ##
 The local version of Antlog is the same as the online version, but the event organiser has administrator access to run events.
@@ -17,7 +17,7 @@ The event organiser can confirm or delete entrants to the event, do the draw and
 Finally the event organiser can import the database downloaded from the online site, and export the database to update the central database.
 The title bar shows the IP address of the server for other users to connect to.
 
-[[images/title-local.png]]
+![Title Bar of Local Installation](images/title-local.png)
 
 For security reasons, the database exported from the online version of Antlog is somewhat redacted. 
 All of the user passwords are set to "password" and the email addresses to "email@example.com". 
