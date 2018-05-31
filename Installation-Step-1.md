@@ -7,10 +7,10 @@ Note that AntLog requires a web server even if it is to be used on a single mach
 mySQL is the database used to store all of AntLog's data. mySQL is automatically installed as part of XAMPP.
 
 ## PHP ##
-PHP is also installed as part of XAMPP. Note that AntLog requires PHP version 5.4 or later.
+PHP is also installed as part of XAMPP. Note that AntLog requires PHP version 5.4 or later. Currently AntLog will not work with PHP 7.2 or later.
 
 # Step 1: Install XAMPP #
-The simplest way to install Apache, mySQL and PHP is to install [XAMPP](https://www.apachefriends.org/download.html). For running AntLog on Windows, it's easiest to install XAMPP as a  [Portable App](http://portableapps.com/apps/development/xampp). In fact both download routes take you to the SourceForge page where you can choose either version. Select the latest version from the list, then select the xampp-portable executable (currently `xampp-portable-win32-5.6.8-0-VC11-installer.exe`). Download and run the Windows installer and accept the default option to install to `c:\xampp`. 
+The simplest way to install Apache, mySQL and PHP is to install [XAMPP](https://www.apachefriends.org/download.html). For running AntLog on Windows, it's easiest to install XAMPP as a  [Portable App](http://portableapps.com/apps/development/xampp). In fact both download routes take you to the SourceForge page where you can choose either version. Select the latest 5.6.x version from the list, then select the xampp-portable executable (currently `xampp-portable-win32-5.6.36-0-VC11-installer.exe` is recommended). Download and run the Windows installer and accept the default option to install to `c:\xampp`. 
 
 XAMPP is also available for OSX and Linux. Most Linux distributions provide Apache, mySQL and PHP packages so you may wish to use those versions instead.
 
