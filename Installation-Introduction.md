@@ -7,7 +7,7 @@ Events need to be self-contained for reliability and to avoid making event venue
 
 To simply run AntLog in order to run an event the best solution is to download the zip file containing just the production files.
 
-[Quick Installation](https://github.com/GaryA/antlog/wiki/Installation-Step-1)  
+[Quick Installation (Windows)](https://github.com/GaryA/antlog/wiki/Installation-Step-1) [(Linux)](https://github.com/GaryA/antlog/wiki/Installation-(Linux)) 
 
 For development, the best way to install AntLog is by using Composer to install AntLog and all the libraries it depends upon. 
 The installation of Composer is also described in the installation guide.
