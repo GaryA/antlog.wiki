@@ -1,1 +1,1 @@
-test
+Run antlog easily with docker https://hub.docker.com/r/mohitburkule/antlog-image
